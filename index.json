@@ -1,0 +1,113 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "EG",
+  "name": "Egypt"
+ },
+ "at": "2026-12-09T17:14:51Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 100340,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12111,
+   "bytes": 899750,
+   "south": 21.7666,
+   "north": 27.0816
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12660,
+   "bytes": 899777,
+   "south": 27.0815,
+   "north": 28.3486
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12008,
+   "bytes": 899755,
+   "south": 28.3485,
+   "north": 29.9097
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 10166,
+   "bytes": 899785,
+   "south": 29.9096,
+   "north": 30.0031
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 9948,
+   "bytes": 899723,
+   "south": 30.003,
+   "north": 30.0539
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 10238,
+   "bytes": 899720,
+   "south": 30.0539,
+   "north": 30.1195
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 10808,
+   "bytes": 899918,
+   "south": 30.1194,
+   "north": 30.4689
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 10775,
+   "bytes": 899904,
+   "south": 30.4689,
+   "north": 31.0981
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 9471,
+   "bytes": 899738,
+   "south": 31.098,
+   "north": 31.4305
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 2155,
+   "bytes": 151725,
+   "south": 31.4305,
+   "north": 31.97
+  }
+ ],
+ "bytes": 8249795,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 11304,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 8210,
+    "bytes": 899726,
+    "south": 21.9964,
+    "north": 30.2853
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 3094,
+    "bytes": 372236,
+    "south": 30.2852,
+    "north": 31.6834
+   }
+  ],
+  "bytes": 1271962
+ },
+ "repository": "civic-perks-osm-eg",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
