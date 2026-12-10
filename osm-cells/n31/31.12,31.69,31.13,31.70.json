@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.12,"west":31.69,"north":31.13,"east":31.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1090852645",31.12133,31.69488,"ميت عاصم","public_transport/halt"],["way/1136425810",31.12176,31.69581,"","public_transport/platform"]]}

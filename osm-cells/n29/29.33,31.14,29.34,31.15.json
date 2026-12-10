@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":29.33,"west":31.14,"north":29.34,"east":31.15},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10685533579",29.33268,31.14243,"محطة قطار","public_transport/station"],["way/1148480306",29.33285,31.14117,"","public_transport/platform"]]}

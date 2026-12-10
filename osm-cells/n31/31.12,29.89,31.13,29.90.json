@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.12,"west":29.89,"north":31.13,"east":29.9},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6180637401",31.12301,29.89261,"","amenity/toilets"],["way/1224931353",31.12403,29.89162,"","man_made/pumping_station"]]}

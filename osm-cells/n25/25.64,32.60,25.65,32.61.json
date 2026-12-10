@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.64,"west":32.6,"north":25.65,"east":32.61},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9391403088",25.64663,32.60824,"","amenity/atm"],["way/702979146",25.64782,32.60829,"","man_made/pier"]]}

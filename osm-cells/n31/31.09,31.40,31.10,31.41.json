@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.09,"west":31.4,"north":31.1,"east":31.41},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6487765594",31.09509,31.4048,"شرنقاش","public_transport/halt"],["way/1136471621",31.09599,31.40525,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":31.04,"west":31.44,"north":31.05,"east":31.45},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1090854131",31.04657,31.44311,"الدنابيق","public_transport/halt"],["way/1136416780",31.04685,31.44308,"","public_transport/platform"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":22.81,"west":31.46,"north":22.82,"east":31.47},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3382736052",22.81588,31.46732,"Small cafe","amenity/cafe"],["way/649629085",22.81779,31.46267,"","aeroway/helipad"]]}
