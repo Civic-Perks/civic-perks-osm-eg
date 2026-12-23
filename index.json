@@ -4,84 +4,84 @@
   "iso": "EG",
   "name": "Egypt"
  },
- "at": "2026-12-09T17:14:51Z",
+ "at": "2026-12-23T11:56:17Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 100340,
+ "count": 100818,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 12111,
-   "bytes": 899750,
+   "count": 12074,
+   "bytes": 899726,
    "south": 21.7666,
-   "north": 27.0816
+   "north": 27.081
   },
   {
    "file": "places/part-0002.json",
-   "count": 12660,
-   "bytes": 899777,
-   "south": 27.0815,
-   "north": 28.3486
+   "count": 12669,
+   "bytes": 899815,
+   "south": 27.0809,
+   "north": 28.3432
   },
   {
    "file": "places/part-0003.json",
-   "count": 12008,
-   "bytes": 899755,
-   "south": 28.3485,
-   "north": 29.9097
+   "count": 12025,
+   "bytes": 899743,
+   "south": 28.3433,
+   "north": 29.9063
   },
   {
    "file": "places/part-0004.json",
-   "count": 10166,
-   "bytes": 899785,
-   "south": 29.9096,
-   "north": 30.0031
+   "count": 10284,
+   "bytes": 899721,
+   "south": 29.9063,
+   "north": 30.0012
   },
   {
    "file": "places/part-0005.json",
-   "count": 9948,
-   "bytes": 899723,
-   "south": 30.003,
-   "north": 30.0539
+   "count": 9987,
+   "bytes": 899752,
+   "south": 30.0011,
+   "north": 30.0529
   },
   {
    "file": "places/part-0006.json",
-   "count": 10238,
-   "bytes": 899720,
-   "south": 30.0539,
-   "north": 30.1195
+   "count": 10165,
+   "bytes": 899757,
+   "south": 30.0528,
+   "north": 30.1165
   },
   {
    "file": "places/part-0007.json",
-   "count": 10808,
-   "bytes": 899918,
-   "south": 30.1194,
-   "north": 30.4689
+   "count": 10843,
+   "bytes": 899726,
+   "south": 30.1164,
+   "north": 30.4137
   },
   {
    "file": "places/part-0008.json",
-   "count": 10775,
-   "bytes": 899904,
-   "south": 30.4689,
-   "north": 31.0981
+   "count": 10785,
+   "bytes": 899777,
+   "south": 30.414,
+   "north": 31.0784
   },
   {
    "file": "places/part-0009.json",
-   "count": 9471,
-   "bytes": 899738,
-   "south": 31.098,
-   "north": 31.4305
+   "count": 9450,
+   "bytes": 899844,
+   "south": 31.0783,
+   "north": 31.3874
   },
   {
    "file": "places/part-0010.json",
-   "count": 2155,
-   "bytes": 151725,
-   "south": 31.4305,
+   "count": 2536,
+   "bytes": 185407,
+   "south": 31.3875,
    "north": 31.97
   }
  ],
- "bytes": 8249795,
+ "bytes": 8283268,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -91,23 +91,32 @@
   "parts": [
    {
     "file": "cities/part-0001.json",
-    "count": 8210,
-    "bytes": 899726,
+    "count": 8211,
+    "bytes": 899784,
     "south": 21.9964,
     "north": 30.2853
    },
    {
     "file": "cities/part-0002.json",
-    "count": 3094,
-    "bytes": 372236,
-    "south": 30.2852,
+    "count": 3093,
+    "bytes": 372155,
+    "south": 30.2853,
     "north": 31.6834
    }
   ],
-  "bytes": 1271962
+  "bytes": 1271939
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-23T11:56:17Z",
+  "count": 6163,
+  "routes": 57,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-eg",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 14822
+ "cells": 15003
 }

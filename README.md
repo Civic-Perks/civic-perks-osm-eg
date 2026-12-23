@@ -4,8 +4,9 @@ The named places and the cities of **Egypt** (EG), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 100,340 places in 10 part(s) of this repository
+- 100,818 places in 10 part(s) of this repository
 - 11,304 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 6,163 transport stops and 57 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
